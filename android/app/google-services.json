@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "501301073",
+    "project_id": "car-washing-services-app-99",
+    "storage_bucket": "car-washing-services-app-99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:501301073:android:9e27470f65dbae384edd70",
+        "android_client_info": {
+          "package_name": "com.makeinsatara.car_washing_services"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj-tqm7XbQjmWzFa6JtbwRqNtO74o7Psw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

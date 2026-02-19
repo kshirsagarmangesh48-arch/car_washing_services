@@ -1,0 +1,16 @@
+{
+  "login": "लॉगिन",
+  "signup": "साइन अप",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+  "forgot_password": "पासवर्ड भूल गए?",
+  "dont_have_account": "क्या आपका खाता नहीं है? ",
+  "already_have_account": "पहले से ही खाता है? ",
+  "welcome_back": "वापस स्वागत है",
+  "create_account": "खाता बनाएं",
+  "home": "होम",
+  "car_care": "कार केयर सर्विसेज",
+  "service_history": "सेवा इतिहास",
+  "no_history_found": "कोई सेवा इतिहास नहीं मिला।",
+  "welcome_to_car_care": "कार केयर सर्विसेज में आपका स्वागत है"
+}
